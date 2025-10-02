@@ -1,0 +1,9 @@
+import zipfile
+
+html_content = """  <!-- Dán toàn bộ mã HTML mình đã gửi bên trên vào đây -->  """
+
+zip_filename = "trung_thu_mai.zip"
+with zipfile.ZipFile(zip_filename, "w") as zipf:
+    zipf.writestr("index.html", html_content)
+
+print(f"Đã tạo file {zip_filename}. Bạn có thể upload file này lên Google Drive hoặc Netlify để lấy link tải.")
